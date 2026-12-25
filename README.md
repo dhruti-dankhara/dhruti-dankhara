@@ -6,7 +6,7 @@
 - 🔧 Built a **service & repair management** system with automatic task assignment and a drag-and-drop QC form builder
 - 🐍 Building backends in **Python / Django / Django REST Framework**, including a multi-client HRMS with dynamic custom fields
 
-**Tech:** PHP · Laravel · Laravel Nova · Python · Django · DRF · FastAPI · React.js · Tailwind CSS · Alpine.js · MySQL · PHPUnit · Playwright · Git
+**Tech:** PHP · Laravel · Laravel Nova · Python · Django · DRF · React.js · Tailwind CSS · Alpine.js · MySQL · PHPUnit · Git
 
 Most of my work lives in private company repositories.
 
